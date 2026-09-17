@@ -634,8 +634,6 @@ MISP-д:
 
 ### 📝 Credential жагсаалт бэлдэх
 
-Сурагчдад түгээхэд зориулсан жишээ format:
-
 ```
 ╔═══════════════════════════════════════╗
 ║  Team-Alpha — Credentials             ║
@@ -827,25 +825,6 @@ docker compose up -d
 
 ---
 
-## ✅ Эцсийн checklist — Лаб хичээлийн өмнөх өдөр
-
-- [ ] Ubuntu 24.04 LTS сервер бэлэн
-- [ ] Docker & Compose v2.17+ суусан
-- [ ] Firewall дээр порт 443, 8443 нээлттэй
-- [ ] IRIS https://SERVER_IP дээр ажиллаж байна
-- [ ] MISP https://SERVER_IP:8443 дээр ажиллаж байна
-- [ ] IRIS admin нууц үг хадгалсан
-- [ ] MISP admin нууц үг сольсон
-- [ ] MISP feed 1-2 идэвхжүүлсэн ба IOC татсан
-- [ ] IRIS MISP module суулгасан ба тест хийсэн
-- [ ] IRIS VT module суулгасан
-- [ ] IRIS customer үүсгэсэн
-- [ ] MISP organisation үүсгэсэн
-- [ ] Сурагчдын account үүсгэсэн
-- [ ] Credential хуудас хэвлэсэн
-- [ ] Сүлжээгээр сурагчдын Wazuh VM-с ping болон curl тестлэсэн
-
----
 
 ## 📞 Тусламж шаардлагатай бол
 
